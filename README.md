@@ -3,7 +3,8 @@
   <p>I'm a Full-Stack Developer</p>
 <p>
   <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
-  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" />
+  <img src="https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vue.js&logoColor=4FC08D" />
+  <img src="https://img.shields.io/badge/React-20232a?style=for-the-badge&logo=react&logoColor=61DAFB" />
 </p>
 </div>
 
@@ -12,7 +13,7 @@
 <ul>
   <li><strong>Languages:</strong> C#, JavaScript, TypeScript</li>
   <li><strong>Frontend:</strong> Vue.js, React </li>
-  <li><strong>Backend:</strong> .NET Core </li>
+  <li><strong>Backend:</strong> .NET </li>
 </ul>
 
 ## <img src="https://img.icons8.com/ios/30/activity-history.png" width="20"/> GitHub Stats
